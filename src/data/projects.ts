@@ -27,4 +27,11 @@ export const projects: Project[] = [
     tags: ["React", "REST API", "PokeAPI"],
     href: "https://my-poke-app-livid.vercel.app/",
   },
+  {
+    title: "Máquinas",
+    description:
+      "Daily delivery log that replaces a spreadsheet: fills in quantities from pasted messages, with a monthly grid and sales, cost and profit summaries.",
+    tags: ["Next.js", "Supabase", "Auth"],
+    href: "https://maquinas-ochre.vercel.app/",
+  },
 ];
